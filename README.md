@@ -89,6 +89,7 @@ The frontend will be available at `http://localhost:3000`
 - PHP 8.1+
 - MySQL
 - Laravel Sanctum (API Authentication)
+- Filament v3 (Admin Dashboard)
 
 ### Frontend
 - Next.js 14 (App Router)
@@ -116,6 +117,31 @@ Edit `backend/config/cors.php` if you need to change allowed origins.
 2. Start Laravel backend: `cd backend && php artisan serve`
 3. Start Next.js frontend: `cd frontend && npm run dev`
 4. Access the application at `http://localhost:3000`
+5. Access the admin dashboard at `http://localhost:8000/admin` (after Filament setup)
+
+## Admin Dashboard Setup
+
+The project includes a pre-configured Filament admin dashboard. To enable it:
+
+```bash
+cd backend
+
+# Install Filament package
+composer require filament/filament:"^3.0" -W
+
+# Run migrations
+php artisan migrate
+
+# Create an admin user
+php artisan make:filament-user
+
+# Start the server
+php artisan serve
+```
+
+Then access the dashboard at `http://localhost:8000/admin`.
+
+See [backend/FILAMENT_SETUP.md](backend/FILAMENT_SETUP.md) for detailed documentation.
 
 ## License
 

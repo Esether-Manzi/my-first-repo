@@ -47,6 +47,31 @@ php artisan serve
 
 The API will be available at `http://localhost:8000`
 
+## Admin Dashboard (Filament)
+
+This project includes a Filament admin dashboard for managing your application.
+
+### Quick Setup
+
+1. Install Filament package:
+```bash
+composer require filament/filament:"^3.0" -W
+```
+
+2. Run migrations:
+```bash
+php artisan migrate
+```
+
+3. Create an admin user:
+```bash
+php artisan make:filament-user
+```
+
+4. Access the dashboard at: `http://localhost:8000/admin`
+
+See [FILAMENT_SETUP.md](FILAMENT_SETUP.md) for detailed documentation.
+
 ## API Routes
 
 - `GET /` - API health check

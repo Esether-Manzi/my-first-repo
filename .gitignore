@@ -1,39 +1,11 @@
 ```
 # Dependencies
-node_modules/
 vendor/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# PHP
-vendor/
-composer.lock
-
-# Node.js
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
 
 # Logs
 *.log
 
-# Environment specific
+# Environment
 .env
 .env.local
 .env.*
@@ -41,19 +13,14 @@ yarn-error.log*
 # IDE
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
-.DS_Store
-Thumbs.db
+# Build artifacts
+bootstrap/cache/
+storage/logs/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Temporary files
-*.tmp
-*.temp
+# Filament specific
+filament/
 ```
